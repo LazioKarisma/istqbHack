@@ -1,20 +1,39 @@
-<div class="hero">
-  <span class="badge">Based on the official Syllabus v4.0.1</span>
-  <h1>ISTQB® Certified Tester<br>Foundation Level (CTFL)</h1>
-  <p class="lead">Learn. Practice. Improve. Prepare together.</p>
-  <div class="hero-actions">
-    <a class="btn btn-primary" href="#">Start Chapter 01 →</a>
-    <a class="btn" href="#">My progress</a>
+<section class="hero">
+  <div class="hero-text">
+    <span class="badge">Syllabus v4.0.1 · CTFL</span>
+    <h1>ISTQB® Foundation Level<span>Study Hub</span></h1>
+    <p class="lead">Belajar, latihan, dan review materi CTFL v4.0 dalam satu tempat yang rapi.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="chapters/01-fundamentals/">Mulai Chapter 01 →</a>
+      <a class="btn btn-ghost" href="#">Lihat progress</a>
+    </div>
   </div>
+  <div class="hero-stats">
+    <div class="stat"><strong>6</strong><span>Chapter</span></div>
+    <div class="stat"><strong>v4.0</strong><span>Syllabus</span></div>
+    <div class="stat"><strong>Free</strong><span>Akses</span></div>
+  </div>
+</section>
+
+## Daftar Chapter
+
+<p class="section-note">Urut dari dasar hingga tools</p>
+
+<ol class="chapters">
+  <li><a href="chapters/01-fundamentals/"><span class="num">01</span><span class="title">Fundamentals of Testing</span><span class="arrow">→</span></a></li>
+  <li><a href="#"><span class="num">02</span><span class="title">Testing Throughout the SDLC</span><span class="arrow">→</span></a></li>
+  <li><a href="#"><span class="num">03</span><span class="title">Static Testing</span><span class="arrow">→</span></a></li>
+  <li><a href="#"><span class="num">04</span><span class="title">Test Analysis and Design</span><span class="arrow">→</span></a></li>
+  <li><a href="#"><span class="num">05</span><span class="title">Managing the Test Activities</span><span class="arrow">→</span></a></li>
+  <li><a href="#"><span class="num">06</span><span class="title">Test Tools</span><span class="arrow">→</span></a></li>
+</ol>
+
+## Tips Belajar
+
+<div class="tip">
+  <strong>Tip:</strong> Selesaikan satu chapter, lalu lanjut ke berikutnya. Progress Anda tersimpan di perangkat ini.
 </div>
 
-## The six syllabus chapters
+### Cara memakai
 
-<div class="grid">
-  <a class="card" href="#"><span class="num">01</span><h3>Fundamentals of Testing</h3></a>
-  <a class="card" href="#"><span class="num">02</span><h3>Testing Throughout the SDLC</h3></a>
-  <a class="card" href="#"><span class="num">03</span><h3>Static Testing</h3></a>
-  <a class="card" href="#"><span class="num">04</span><h3>Test Analysis and Design</h3></a>
-  <a class="card" href="#"><span class="num">05</span><h3>Managing the Test Activities</h3></a>
-  <a class="card" href="#"><span class="num">06</span><h3>Test Tools</h3></a>
-</div>
+Mulai dari Chapter 01, lalu kerjakan contoh soal di setiap chapter sebelum pindah ke chapter berikutnya.
