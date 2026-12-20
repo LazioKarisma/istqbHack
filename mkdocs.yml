@@ -1,0 +1,36 @@
+site_name: ISTQB CTFL v4.0 — Study With Me
+site_description: Learn. Practice. Improve. Prepare together.
+site_url: https://laziokarisma.github.io/istqbHack/
+repo_url: https://github.com/LazioKarisma/istqbHack
+repo_name: istqbHack
+
+theme:
+  name: material
+  font:
+    text: Inter
+  palette:
+    - scheme: default
+      primary: blue-grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue-grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.superfences
