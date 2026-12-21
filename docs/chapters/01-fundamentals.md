@@ -110,3 +110,55 @@ Pada tim kecil, satu orang bisa memegang kedua peran.
 
 !!! success "Ringkasan"
     Testing adalah proses berkelanjutan untuk menemukan defect dan memberi informasi kualitas. Prinsip, aktivitas, dan skill di atas membantu tester bekerja secara efektif dalam konteks apa pun.
+
+## Posisi Testing: QA, QC, dan Software Testing
+
+Software testing bukan berdiri sendiri. Ia berada di dalam **Quality Assurance (QA)** dan termasuk dalam **Quality Control (QC)**. Memahami hubungan ketiganya membantu Anda mengetahui posisi peran Anda di tim.
+
+### Gambaran besar
+
+```text
+Quality Assurance (QA)  ── memastikan PROSES menghasilkan kualitas
+│
+├── Quality Control (QC) ── memeriksa PRODUK
+│   │
+│   └── Software Testing ── mengevaluasi perilaku software
+│                            untuk menemukan defect dan
+│                            memverifikasi requirement
+```
+
+### Perbedaan singkat
+
+!!! abstract "QA: fokus pada proses"
+    Mencegah defect dengan memastikan standar, proses, dan kebiasaan tim sudah benar sejak awal.
+
+    - Menentukan standar dan proses pengembangan
+    - Review proses dan dokumen
+    - Audit dan continuous improvement
+    - Pelatihan dan panduan untuk tim
+
+!!! abstract "QC: fokus pada produk"
+    Mendeteksi defect pada hasil kerja sebelum rilis.
+
+    - Inspeksi dan review hasil kerja
+    - Testing sebagai aktivitas utama
+    - Verifikasi terhadap requirement
+    - Pelaporan defect dan status kualitas
+
+!!! success "Software Testing: peran Anda"
+    Bagian dari QC yang secara langsung mengevaluasi software dengan menjalankan atau memeriksanya, untuk menemukan defect dan memastikan requirement terpenuhi.
+
+### Perbandingan
+
+| Aspek | QA | QC | Software Testing |
+|---|---|---|---|
+| Fokus | Proses | Produk | Perilaku software |
+| Pendekatan | Pencegahan (preventive) | Deteksi (detective) | Deteksi (detective) |
+| Pertanyaan utama | Apakah kita membangun dengan cara yang benar? | Apakah hasilnya sudah benar? | Apakah software berperilaku sesuai requirement? |
+| Kapan dilakukan | Sepanjang proses | Setelah atau selama produk dibuat | Sepanjang SDLC, terutama saat test execution |
+| Contoh aktivitas | Menyusun definition of done, audit proses, memperbaiki workflow CI/CD | Code review, inspeksi, pemeriksaan hasil build | Test case, test execution, defect report |
+
+!!! example "Contoh di tim Anda"
+    - Menetapkan bahwa setiap user story wajib punya acceptance criteria sebelum development dimulai adalah **QA**.
+    - Menjalankan regression test pada fitur Sales Tools sebelum rilis adalah **Software Testing** (bagian dari QC).
+    - Memutuskan apakah hasil regression cukup untuk rilis adalah **QC**.
