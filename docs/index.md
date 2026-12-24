@@ -21,7 +21,7 @@
 
 <ol class="chapters">
   <li><a href="chapters/01-fundamentals/"><span class="num">01</span><span class="title">Fundamentals of Testing</span><span class="arrow">→</span></a></li>
-  <li><a href="#"><span class="num">02</span><span class="title">Testing Throughout the SDLC</span><span class="arrow">→</span></a></li>
+  <li><a href="chapters/02-testing-throughout-sdlc.md"><span class="num">02</span><span class="title">Testing Throughout the SDLC</span><span class="arrow">→</span></a></li>
   <li><a href="#"><span class="num">03</span><span class="title">Static Testing</span><span class="arrow">→</span></a></li>
   <li><a href="#"><span class="num">04</span><span class="title">Test Analysis and Design</span><span class="arrow">→</span></a></li>
   <li><a href="#"><span class="num">05</span><span class="title">Managing the Test Activities</span><span class="arrow">→</span></a></li>
