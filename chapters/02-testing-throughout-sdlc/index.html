@@ -1,0 +1,1166 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Learn. Practice. Improve. Prepare together.">
+      
+      
+      
+        <link rel="canonical" href="https://laziokarisma.github.io/istqbHack/chapters/02-testing-throughout-sdlc/">
+      
+      
+        <link rel="prev" href="../01-fundamentals/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Chapter 02: Testing Throughout the Software Development Lifecycle - ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-02-testing-throughout-the-software-development-lifecycle" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING" class="md-header__button md-logo" aria-label="ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 02: Testing Throughout the Software Development Lifecycle
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LazioKarisma/istqbHack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    istqbHack
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING" class="md-nav__button md-logo" aria-label="ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ISTQB CTFL v4.0 —  LAZIO ISTQB TESTING
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LazioKarisma/istqbHack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    istqbHack
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapters
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Chapters
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-fundamentals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 01: Fundamentals of Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 02: Testing Throughout the Software Development Lifecycle
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 02: Testing Throughout the Software Development Lifecycle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#21-learning-objectives-for-testing-throughout-the-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Learning Objectives for Testing Throughout the Software
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.1 Learning Objectives for Testing Throughout the Software">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#211-software-development-and-software-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.1 Software Development and Software Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#212-software-development-lifecycle-models-in-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.2 Software Development Lifecycle Models in Context
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-test-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Test Levels
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.2 Test Levels">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221-component-unit-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1 Component / Unit Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222-integration-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2 Integration Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#223-system-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.3 System Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#224-acceptance-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.4 Acceptance Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-test-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Test Types
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.3 Test Types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#231-functional-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.1 Functional Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#232-non-functional-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.2 Non-functional Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#233-white-box-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3 White-box Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#234-change-related-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.4 Change-related Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#235-test-types-and-test-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.5 Test Types and Test Levels
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24-maintenance-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Maintenance Testing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.4 Maintenance Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#241-triggers-and-maintenance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.1 Triggers and Maintenance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#242-impact-analysis-and-maintenance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.2 Impact Analysis and Maintenance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#21-learning-objectives-for-testing-throughout-the-software" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Learning Objectives for Testing Throughout the Software
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.1 Learning Objectives for Testing Throughout the Software">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#211-software-development-and-software-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.1 Software Development and Software Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#212-software-development-lifecycle-models-in-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.2 Software Development Lifecycle Models in Context
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-test-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Test Levels
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.2 Test Levels">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221-component-unit-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1 Component / Unit Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222-integration-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2 Integration Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#223-system-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.3 System Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#224-acceptance-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.4 Acceptance Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-test-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Test Types
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.3 Test Types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#231-functional-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.1 Functional Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#232-non-functional-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.2 Non-functional Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#233-white-box-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3 White-box Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#234-change-related-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.4 Change-related Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#235-test-types-and-test-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.5 Test Types and Test Levels
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24-maintenance-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Maintenance Testing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.4 Maintenance Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#241-triggers-and-maintenance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.1 Triggers and Maintenance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#242-impact-analysis-and-maintenance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.2 Impact Analysis and Maintenance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="chapter-02-testing-throughout-the-software-development-lifecycle">Chapter 02: Testing Throughout the Software Development Lifecycle</h1>
+<p class="section-note">Basic draft · Based on ISTQB® Certified Tester Foundation Level Syllabus v4.0.1</p>
+
+<p>Chapter ini membahas bagaimana testing berjalan di dalam proses pengembangan software. Testing tidak hanya dilakukan di akhir, tetapi mengikuti setiap tahap SDLC sesuai model yang dipakai tim.</p>
+<h2 id="21-learning-objectives-for-testing-throughout-the-software">2.1 Learning Objectives for Testing Throughout the Software</h2>
+<p>Setelah mempelajari bagian ini, Anda diharapkan mampu:</p>
+<ul>
+<li>Menjelaskan hubungan antara software development dan software testing.</li>
+<li>Membandingkan model SDLC dan posisi testing di dalamnya.</li>
+<li>Menjelaskan level, tipe, dan tujuan testing.</li>
+<li>Menjelaskan peran maintenance testing dan impact analysis.</li>
+</ul>
+<h3 id="211-software-development-and-software-testing">2.1.1 Software Development and Software Testing</h3>
+<p>Software development menghasilkan produk, sedangkan software testing memeriksa produk tersebut. Keduanya harus berjalan beriringan.</p>
+<ul>
+<li>Testing yang dimulai lebih awal membantu menemukan defect ketika biaya perbaikannya masih rendah.</li>
+<li>Setiap aktivitas development (requirement, desain, coding) memiliki aktivitas testing yang sesuai.</li>
+<li>Basis test (requirement, user story, desain, kode) harus tersedia agar test dapat dirancang.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Ingat</p>
+<p>Semakin lambat defect ditemukan, semakin mahal biaya perbaikannya.</p>
+</div>
+<h3 id="212-software-development-lifecycle-models-in-context">2.1.2 Software Development Lifecycle Models in Context</h3>
+<p>Model SDLC menentukan kapan dan bagaimana testing dilakukan. Beberapa model yang umum:</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Karakteristik</th>
+<th>Peran testing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sequential</strong> (Waterfall)</td>
+<td>Tahap berurutan, satu tahap selesai sebelum tahap berikutnya</td>
+<td>Testing dilakukan setelah tahap development selesai</td>
+</tr>
+<tr>
+<td><strong>V-Model</strong></td>
+<td>Setiap tahap development punya pasangan tahap testing</td>
+<td>Test level dirancang sejak tahap analisis</td>
+</tr>
+<tr>
+<td><strong>Iterative / Incremental</strong></td>
+<td>Software dibangun bertahap dalam siklus berulang</td>
+<td>Testing dilakukan di setiap iterasi</td>
+</tr>
+<tr>
+<td><strong>Agile</strong> (Scrum, Kanban)</td>
+<td>Siklus pendek, kolaborasi erat, perubahan requirement diterima</td>
+<td>Testing berjalan bersama development, sering otomatis</td>
+</tr>
+<tr>
+<td><strong>DevOps / CI/CD</strong></td>
+<td>Build, test, dan deploy berjalan otomatis dan sering</td>
+<td>Automated testing menjadi gerbang kualitas di pipeline</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition example">
+<p class="admonition-title">Contoh di tim Anda</p>
+<p>Pada tim Sales Tools yang menggunakan Jenkins, regression test otomatis berjalan di pipeline setiap kali ada perubahan. Ini adalah contoh testing yang terintegrasi dengan model iteratif dan CI/CD.</p>
+</div>
+<h2 id="22-test-levels">2.2 Test Levels</h2>
+<p>Test level adalah kelompok aktivitas testing yang difokuskan pada tingkat tertentu dari sistem. Setiap level memiliki tujuan, basis test, dan pihak yang bertanggung jawab yang berbeda.</p>
+<table>
+<thead>
+<tr>
+<th>Test level</th>
+<th>Fokus</th>
+<th>Basis test umum</th>
+<th>Dilakukan oleh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Component (unit)</td>
+<td>Unit kode terkecil</td>
+<td>Desain dan kode</td>
+<td>Developer, sering dibantu tester</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td>Interaksi antar komponen</td>
+<td>Desain arsitektur, interface</td>
+<td>Developer dan tester</td>
+</tr>
+<tr>
+<td>System</td>
+<td>Sistem secara utuh</td>
+<td>Requirement, spesifikasi sistem</td>
+<td>Tester (independen)</td>
+</tr>
+<tr>
+<td>Acceptance</td>
+<td>Kesiapan rilis dari sisi bisnis</td>
+<td>Kebutuhan pengguna, kontrak</td>
+<td>Pengguna, business, dan tim QA</td>
+</tr>
+</tbody>
+</table>
+<h3 id="221-component-unit-testing">2.2.1 Component / Unit Testing</h3>
+<p>Menguji bagian terkecil yang dapat diuji secara terpisah, misalnya satu fungsi, method, atau class.</p>
+<ul>
+<li>Dilakukan dekat dengan kode, biasanya oleh developer.</li>
+<li>Sering menggunakan <strong>mock</strong> atau <strong>stub</strong> untuk menggantikan dependensi.</li>
+<li>Cepat dijalankan dan mudah diotomasi.</li>
+</ul>
+<h3 id="222-integration-testing">2.2.2 Integration Testing</h3>
+<p>Menguji interaksi antar komponen atau sistem, misalnya API yang memanggil database, atau dua service yang saling bertukar data.</p>
+<ul>
+<li>Fokus pada interface dan alur data antar bagian.</li>
+<li>Defect yang sering ditemukan: format data tidak cocok, urutan panggilan salah, atau timeout.</li>
+</ul>
+<h3 id="223-system-testing">2.2.3 System Testing</h3>
+<p>Menguji sistem secara utuh terhadap requirement, termasuk behavior end-to-end.</p>
+<ul>
+<li>Dilakukan di environment yang mendekati production.</li>
+<li>Mencakup functional dan non-functional testing.</li>
+</ul>
+<h3 id="224-acceptance-testing">2.2.4 Acceptance Testing</h3>
+<p>Memastikan sistem siap digunakan oleh pengguna dan memenuhi kebutuhan bisnis.</p>
+<ul>
+<li>Contoh: <strong>User Acceptance Testing (UAT)</strong>, operational acceptance, dan contract acceptance.</li>
+<li>Keputusan rilis sering bergantung pada hasil acceptance testing.</li>
+</ul>
+<h2 id="23-test-types">2.3 Test Types</h2>
+<p>Test type adalah kelompok test yang berfokus pada tujuan tertentu, bukan pada level tertentu.</p>
+<h3 id="231-functional-testing">2.3.1 Functional Testing</h3>
+<p>Menguji <strong>apa yang dilakukan</strong> sistem, yaitu fungsi dan kebutuhan bisnis.</p>
+<ul>
+<li>Contoh: login berhasil dengan kredensial benar, transaksi tersimpan setelah konfirmasi.</li>
+<li>Teknik umum: equivalence partitioning, boundary value analysis, decision table.</li>
+</ul>
+<h3 id="232-non-functional-testing">2.3.2 Non-functional Testing</h3>
+<p>Menguji <strong>seberapa baik</strong> sistem melakukan fungsinya.</p>
+<ul>
+<li><strong>Performance</strong>: waktu respons dan throughput.</li>
+<li><strong>Load dan stress</strong>: perilaku di beban normal dan ekstrem.</li>
+<li><strong>Security</strong>: perlindungan data dan akses.</li>
+<li><strong>Usability</strong>: kemudahan penggunaan.</li>
+<li><strong>Reliability</strong>: kemampuan bertahan dalam kondisi tertentu.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Contoh</p>
+<p>Tim Anda menjalankan load test dengan JMeter sebelum rilis. Itu termasuk non-functional testing.</p>
+</div>
+<h3 id="233-white-box-testing">2.3.3 White-box Testing</h3>
+<p>Menguji struktur internal kode, misalnya jalur eksekusi, percabangan, dan coverage.</p>
+<ul>
+<li>Teknik umum: statement coverage, branch coverage, decision coverage.</li>
+<li>Biasanya dilakukan di component testing.</li>
+</ul>
+<h3 id="234-change-related-testing">2.3.4 Change-related Testing</h3>
+<p>Menguji perubahan pada sistem yang sudah ada. Dibagi menjadi dua:</p>
+<ul>
+<li><strong>Confirmation testing (retest)</strong>: memastikan defect yang sudah diperbaiki benar-benar hilang.</li>
+<li><strong>Regression testing</strong>: memastikan perubahan tidak merusak fungsi lain yang sudah berjalan.</li>
+</ul>
+<h3 id="235-test-types-and-test-levels">2.3.5 Test Types and Test Levels</h3>
+<p>Test type dan test level saling melengkapi, bukan saling menggantikan. Contohnya:</p>
+<ul>
+<li>Functional testing bisa dilakukan di level <strong>component</strong>, <strong>integration</strong>, <strong>system</strong>, maupun <strong>acceptance</strong>.</li>
+<li>White-box testing umumnya lebih banyak di level <strong>component</strong>.</li>
+<li>Non-functional testing sering dilakukan di level <strong>system</strong>.</li>
+</ul>
+<h2 id="24-maintenance-testing">2.4 Maintenance Testing</h2>
+<p>Maintenance testing dilakukan pada sistem yang sudah rilis, untuk memastikan perubahan atau perbaikan tidak menimbulkan masalah baru.</p>
+<h3 id="241-triggers-and-maintenance">2.4.1 Triggers and Maintenance</h3>
+<p>Maintenance testing dipicu oleh:</p>
+<ul>
+<li><strong>Perubahan terencana</strong>: fitur baru, peningkatan (enhancement), atau perubahan regulasi.</li>
+<li><strong>Perubahan reaktif</strong>: perbaikan bug, hotfix, atau patch keamanan.</li>
+<li><strong>Perubahan lingkungan</strong>: upgrade OS, database, atau library.</li>
+<li><strong>Retirement</strong>: penghentian sistem atau migrasi data.</li>
+</ul>
+<h3 id="242-impact-analysis-and-maintenance">2.4.2 Impact Analysis and Maintenance</h3>
+<p><strong>Impact analysis</strong> adalah proses menentukan bagian sistem mana yang terpengaruh oleh suatu perubahan, sehingga test yang tepat dapat dipilih.</p>
+<p>Langkah dasarnya:</p>
+<ol>
+<li>Identifikasi perubahan yang dilakukan.</li>
+<li>Telusuri fitur, modul, dan integrasi yang terkait.</li>
+<li>Tentukan test yang perlu dijalankan ulang (regression) dan test baru (confirmation).</li>
+<li>Prioritaskan berdasarkan risiko dan dampak ke pengguna.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Perhatian</p>
+<p>Impact analysis yang buruk dapat membuat regression test terlalu sedikit (ada yang terlewat) atau terlalu banyak (membuang waktu). Keduanya harus dihindari.</p>
+</div>
+<div class="admonition success">
+<p class="admonition-title">Ringkasan</p>
+<p>Testing mengikuti seluruh SDLC. Model development menentukan waktu dan cara testing. Test level dan test type membantu memilih fokus test. Maintenance testing dan impact analysis menjaga kualitas setelah software rilis.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.sections", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
